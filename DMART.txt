@@ -1,0 +1,97 @@
+ 
+ \--- Grocery in stock: ---//
+ID : 
+Item name : 
+ Category :
+Stock: 
+Price: 
+Manufacture date :
+Expiry date :
+ \--- Fastfood in stock: ---//
+ID :
+Itemname : 
+Price :
+Stock : 
+Manufacture date :
+Expiry date :
+ \--- Chocolate in stock: ---//
+ID :
+Itemname : 
+Price :
+Stock : 
+Manufacture date :
+Expiry date :
+ \---  Stationery in stock: ---//
+ID :
+Itemname : 
+Price :
+Stock : 
+ \--- Homeappliances in stock: ---//
+ID :
+Itemname : 
+Price :
+Stock : 
+ \--- Beverages in stock: ---//
+ID : 
+Item name : 
+ Type :
+Price: 
+Stock: 
+Manufacture date :
+Expiry date :
+ \--- Cosmetics in stock: ---//
+ID : 
+Item name : 
+ Brand :
+Price: 
+Stock: 
+Manufacture date :
+Expiry date :
+ \--- Clothing in stock: ---//
+ID : 
+Item name : 
+ Brand :
+Size :
+Color :
+Price: 
+Stock: 
+ \--- Footwear in stock: ---//
+ID : 
+Item name : 
+ Type :
+Size :
+Brand :
+Price: 
+Stock: 
+ \--- Electronics in stock: ---//
+ID : 
+Item name : 
+ Brand :
+Price: 
+Stock: 
+Warranty :
+ \--- Fruits in stock: ---//
+ID : 
+Item name : 
+Price: 
+Stock: 
+Expiry date :
+ \--- Vegetables in stock: ---//
+ID : 
+Item name : 
+Price: 
+Stock: 
+Expiry date :
+ \--- Bakery in stock: ---//
+ID : 
+Item name : 
+Price: 
+Stock: 
+Manufacture date :
+Expiry date :
+ \--- Sports in stock: ---//
+ID : 333
+Item name : bat
+Brand :sg
+Price: 12000
+Stock: 25

@@ -1,0 +1,14 @@
+Crocery Stock:
+Normal: 100
+Standard: 200
+Premium: 200
+
+Frame Stock:
+Small: 100
+Medium: 100
+Large: 50
+
+Gift Stock:
+Type: TOys
+Quantity: 20
+
